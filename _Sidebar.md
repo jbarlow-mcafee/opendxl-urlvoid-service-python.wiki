@@ -27,6 +27,4 @@
 
 * Basic
   * [Host Info](Basic-Host-Info)
-  * [Host Rescan](Basic-Host-Rescan)
-  * [Host Scan](Basic-Host-Scan)
-  * [Stats Remained](Basic-Stats-Remained)
+ 
