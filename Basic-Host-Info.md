@@ -32,57 +32,54 @@ with DxlClient(config) as client:
             request_topic, res.error_message, res.error_code)
 ```
 
-After connecting to the DXL fabric, a _request message_ is created with a topic that targets the "file report" method of the VirusTotal API DXL service.
+After connecting to the DXL fabric, a _request message_ is created with a topic that targets the "host info" method of the URLVoid DXL service.
 
-The next step is to set the payload of the request message. The contents of the payload include the _resource_ to report on (in this case, an MD5 hash).
-
-From the VirusTotal file reports documentation:
-
-> "A md5/sha1/sha256 hash will retrieve the most recent report on a given sample. You may also specify a scan_id (sha256-timestamp as returned by the file upload API) to access a specific report. You can also specify a CSV list made up of a combination of hashes and scan_ids (up to 4 items with the standard request rate), this allows you to perform a batch request with one single call."
-
-The final step is to perform a _synchronous request_ via the DXL fabric. If the _response message_ is not an error its contents are displayed.
+The next step is to set the payload of the request message. The contents of the payload include the _host_ to report on).
 
 ### Output
 
 The output should appear similar to the following:
 
-```python
-{
-    "md5": "7657fcb7d772448a6d8504e4b20168b8",
-    "permalink": "https://www.virustotal.com/file/54bc950d46a0d1aa72048a17c8275743209e6c17bdacfc4cb9601c9ce3ec9a71/analysis/1491516000/",
-    "positives": 61,
-    "resource": "7657fcb7d772448a6d8504e4b20168b8",
-    "response_code": 1,
-    "scan_date": "2017-04-06 22:00:00",
-    "scan_id": "54bc950d46a0d1aa72048a17c8275743209e6c17bdacfc4cb9601c9ce3ec9a71-1491516000",
-    "scans": {
-        "ALYac": {
-            "detected": true,
-            "result": "Gen:Variant.Kazy.8782",
-            "update": "20170406",
-            "version": "1.0.1.9"
-        },
-        "AVG": {
-            "detected": true,
-            "result": "SHeur3.BNDF",
-            "update": "20170406",
-            "version": "16.0.0.4769"
-        },
-
-        ...
-
-        "nProtect": {
-            "detected": true,
-            "result": "Trojan-Spy/W32.ZBot.109056.AR",
-            "update": "20170406",
-            "version": "2017-04-06.02"
-        }
-    },
-    "sha1": "84c7201f7e59cb416280fd69a2e7f2e349ec8242",
-    "sha256": "54bc950d46a0d1aa72048a17c8275743209e6c17bdacfc4cb9601c9ce3ec9a71",
-    "total": 62,
-    "verbose_msg": "Scan finished, information embedded"
-}
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<response>
+    <details>
+         <host>027.ru</host>
+         <updated>1499898632</updated>
+         <http_response_code>0</http_response_code>
+         <domain_age>1134018000</domain_age>
+         <google_page_rank>0</google_page_rank>
+         <alexa_rank>0</alexa_rank>
+         <connect_time>0</connect_time>
+         <header_size>0</header_size>
+         <download_size>0</download_size>
+         <speed_download>0</speed_download>
+         <external_url_redirect/>
+         <ip>
+            <addr>185.53.177.31</addr>
+            <hostname/>
+            <asn>61969</asn>
+            <asname>Team Internet AG</asname>
+            <country_code>DE</country_code>
+            <country_name>Germany</country_name>
+            <region_name/>
+            <city_name/>
+            <continent_code>EU</continent_code>
+            <continent_name>Europe</continent_name>
+            <latitude>51.2993</latitude>
+            <longitude>9.491</longitude>
+         </ip>
+    </details>
+    <detections>
+        <engines>
+             <engine>MyWOT</engine>
+             <engine>SCUMWARE</engine>
+             <engine>Avira</engine>
+        </engines>
+         <count>3</count>
+    </detections>
+    <page_load>0.01</page_load>
+</response>
 ```
 
 The scan results from the various providers are listed.
