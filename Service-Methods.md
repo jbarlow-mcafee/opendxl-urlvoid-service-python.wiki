@@ -1,0 +1,14 @@
+This page provides details regarding the service methods that are exposed by the URLVoid DXL Python Service. When a `DXL Request` message is received, each of these methods will invoke the corresponding URLVoid API method and return the result as a `DXL Response` message.
+
+The URLVoid DXL Python Service uses JSON payloads for the `DXL Request` messages. The `DXL Response` message payload is in XML format (as it was received from the URLVoid API service).
+
+## Host Info
+
+Displays information about the specified website (host). 
+
+* **DXL Request Topic**
+  * `/opendxl-urlvoid/service/urlvapi/host/info`
+* **Request Fields**  
+  * `host` : The host to report on (Required)
+* **Response**
+  * XML as received from URLVoid API Service (see [URLVoid API documentation (http://api.urlvoid.com/dashboard/#usage))
