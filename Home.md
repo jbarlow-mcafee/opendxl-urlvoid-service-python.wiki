@@ -1,6 +1,6 @@
-# URLVoid API DXL Python Service
+# URLVoid DXL Python Service
 
-See the navigation bar on the right for an overview of the URLVoid API DXL Python service, installation and configuration information, and examples.
+See the navigation bar on the right for an overview of the URLVoid DXL Python service, installation and configuration information, and examples.
 
 ## Overview
 
