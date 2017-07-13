@@ -4,7 +4,7 @@ See the navigation bar on the right for an overview of the URLVoid DXL Python se
 
 ## Overview
 
-The URLVoid DXL Python service exposes access to the [URLVoid API](http://api.urlvoid.com/) via the [Data Exchange Layer](http://www.mcafee.com/us/solutions/data-exchange-layer.aspx) (DXL) fabric.
+The URLVoid DXL Python service exposes access to the [URLVoid API](http://www.urlvoid.com/api/) via the [Data Exchange Layer](http://www.mcafee.com/us/solutions/data-exchange-layer.aspx) (DXL) fabric.
 
 ## Installation
 
