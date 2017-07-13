@@ -11,4 +11,4 @@ Displays information about the specified website (host).
 * **Request Fields**  
   * `host` : The host to report on (Required)
 * **Response**
-  * XML as received from URLVoid API Service (see [URLVoid API documentation (http://api.urlvoid.com/dashboard/#usage))
+  * XML as received from URLVoid API Service (see [URLVoid API documentation](http://api.urlvoid.com/dashboard/#usage))
