@@ -82,7 +82,7 @@ The output should appear similar to the following:
 </response>
 ```
 
-The scan results from the various providers are listed.
+The report associated with the specified host is displayed.
 
 
 
