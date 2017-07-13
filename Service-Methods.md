@@ -23,3 +23,15 @@ Updates the report for the specified website (triggers a rescan).
   * `host` : The host to rescan (Required)
 * **Response**
   * XML as received from URLVoid API Service (see [URLVoid API documentation](http://api.urlvoid.com/dashboard/#usage))
+
+## Host Scan
+
+Scans a new website (host) that does not currently exist in the URLVoid database.
+
+* **DXL Request Topic**
+  * `/opendxl-urlvoid/service/urlvapi/host/scan`
+* **Request Fields**  
+  * `host` : The host to scan (Required)
+* **Response**
+  * XML as received from URLVoid API Service (see [URLVoid API documentation](http://api.urlvoid.com/dashboard/#usage))
+
