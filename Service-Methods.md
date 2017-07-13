@@ -35,7 +35,7 @@ Scans a new website (host) that does not currently exist in the URLVoid database
 * **Response**
   * XML as received from URLVoid API Service (see [URLVoid API documentation](http://api.urlvoid.com/dashboard/#usage))
 
-# Stats Remained
+## Stats Remained
 
 Retrieves and displays the number of queries that remain for the account associated with the URLVoid API key.
 
