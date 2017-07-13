@@ -8,7 +8,7 @@ The URLVoid DXL Python service exposes access to the [URLVoid API](http://api.ur
 
 ## Installation
 
-To start using the URLVoid API DXL Python Service:
+To start using the URLVoid DXL Python Service:
 
 * Download the [Latest Release](https://github.com/opendxl/opendxl-urlvoid-service-python/releases/latest)
 * Extract the release .zip file
