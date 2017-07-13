@@ -12,3 +12,14 @@ Displays information about the specified website (host).
   * `host` : The host to report on (Required)
 * **Response**
   * XML as received from URLVoid API Service (see [URLVoid API documentation](http://api.urlvoid.com/dashboard/#usage))
+
+## Host Rescan
+
+Updates the report for the specified website (triggers a rescan).
+
+* **DXL Request Topic**
+  * `/opendxl-urlvoid/service/urlvapi/host/rescan`
+* **Request Fields**  
+  * `host` : The host to rescan (Required)
+* **Response**
+  * XML as received from URLVoid API Service (see [URLVoid API documentation](http://api.urlvoid.com/dashboard/#usage))
