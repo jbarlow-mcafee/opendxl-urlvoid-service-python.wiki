@@ -25,11 +25,12 @@ with DxlClient(config) as client:
     if res.message_type != Message.MESSAGE_TYPE_ERROR:
         payload = MessageUtils.decode_payload(res)
         xml = xml.dom.minidom.parseString(payload)
-        print "Response for URLVoid host info:"
-        print xml.toprettyxml(indent='    ', newl='', encoding="UTF-8")
+        print("Response for URLVoid host info:")
+        print(xml.toprettyxml(
+            indent='    ', newl='', encoding="UTF-8").decode("UTF-8"))
     else:
-        print "Error invoking service with topic '{0}': {1} ({2})".format(
-            request_topic, res.error_message, res.error_code)
+        print("Error invoking service with topic '{0}': {1} ({2})".format(
+            request_topic, res.error_message, res.error_code))
 ```
 
 After connecting to the DXL fabric, a _request message_ is created with a topic that targets the "host info" method of the URLVoid DXL service.
@@ -83,6 +84,3 @@ The output should appear similar to the following:
 ```
 
 The report associated with the specified host is displayed.
-
-
-
